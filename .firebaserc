@@ -1,0 +1,15 @@
+{
+  "projects": {
+    "default": "gunaportfolio-9c341"
+  },
+  "targets": {
+    "portfolio-b2b3f": {
+      "hosting": {
+        "gunareddymopuruportfolio": [
+          "gunareddymopuruportfolio"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}

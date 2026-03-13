@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Portfolio of Guna Reddy Mopuru, a 4th year B.Tech student and aspiring developer." />
+  <title>Guna SekharReddy Mopuru | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+  <canvas id="bg-canvas"></canvas>
+  <div id="scroll-progress"></div>
+  <nav class="glass-nav">
+    <div class="logo">GSRM</div>
+    <ul class="nav-links">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#certifications">Certifications</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="theme-toggle" style="margin-left: 20px; cursor: pointer; font-size: 1.2rem;"><i class="fas fa-moon"></i>
+    </div>
+    <div class="menu-toggle"><i class="fas fa-bars"></i></div>
+  </nav>
+  <main>
+    <section id="hero">
+      <div class="hero-content">
+        <h1 class="glitch" data-text="Guna Reddy Mopuru">Guna Sekhar Reddy Mopuru</h1>
+        <p class="subtitle">4th Year B.Tech Student | Innovator | Data Analyst</p>
+        <div class="cta-buttons">
+          <a href="#contact" class="btn primary">Hire Me</a>
+          <a href="#projects" class="btn secondary">View Work</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <!-- 3D or abstract element will go here -->
+        <div class="orb"></div>
+      </div>
+    </section>
+    <section id="about">
+      <div class="container">
+        <h2>About Me</h2>
+        <div class="about-grid">
+          <div class="about-text">
+            <p>I am a passionate 4th-year B.Tech student with a deep interest in software development and Data
+              Management.
+              I strive to build immersive digital experiences that solve real-world problems.</p>
+            <p>Currently open to opportunities where I can apply my skills and grow as a developer.</p>
+          </div>
+          <div class="about-stats">
+            <div class="stat-card glass-card">
+              <h3>4th</h3>
+              <p>Year B.Tech</p>
+            </div>
+            <div class="stat-card glass-card">
+              <h3>10+</h3>
+              <p>Projects</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="experience">
+      <div class="container">
+        <h2>Experience & Education</h2>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-content glass-card">
+              <span class="date">2022 - Present</span>
+              <h3>B.Tech in Computer Science</h3>
+              <p>Pursuing my Bachelor's degree with a focus on Software Engineering and Data Science.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-content glass-card">
+              <span class="date">2024 - 2026</span>
+              <h3>Web Development Intern</h3>
+              <p>Worked on various web projects, gaining hands-on experience with React and Node.js.</p>
+            </div>
+          </div>
+          <!-- Add more items as needed -->
+        </div>
+      </div>
+    </section>
+    <section id="skills">
+      <div class="container">
+        <h2>Technical Arsenal</h2>
+        <div class="skills-grid">
+          <!-- Skills inserted by JS or hardcoded -->
+          <div class="skill-card glass-card">
+            <i class="fab fa-html5"></i>
+            <h3>HTML5</h3>
+          </div>
+          <div class="skill-card glass-card">
+            <i class="fab fa-css3-alt"></i>
+            <h3>CSS3</h3>
+          </div>
+          <div class="skill-card glass-card">
+            <i class="fab fa-js"></i>
+            <h3>JavaScript</h3>
+          </div>
+          <div class="skill-card glass-card">
+            <i class="fab fa-react"></i>
+            <h3>React</h3>
+          </div>
+          <div class="skill-card glass-card">
+            <i class="fas fa-database"></i>
+            <h3>SQL</h3>
+          </div>
+          <div class="skill-card glass-card">
+            <i class="fab fa-java"></i>
+            <h3>Java</h3>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="projects">
+      <div class="container">
+        <h2>Featured Projects</h2>
+        <div class="filter-container">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="web">Web Dev</button>
+          <button class="filter-btn" data-filter="ml">ML/AI</button>
+          <button class="filter-btn" data-filter="data">Data Analysis</button>
+        </div>
+        <div class="projects-grid">
+          <div class="project-card glass-card" data-category="web">
+            <div class="project-image"></div>
+            <div class="project-info">
+              <h3>Student Management System</h3>
+              <p>Developed a full-stack web application for managing student records.</p>
+              <div class="tags"><span>React</span><span>Node</span></div>
+            </div>
+          </div>
+          <div class="project-card glass-card" data-category="ml">
+            <div class="project-image"></div>
+            <div class="project-info">
+              <h3>UPI Fraud Detection</h3>
+              <p>Build a model to detect fraudulent transactions using machine learning.</p>
+              <div class="tags"><span>Python</span><span>ML</span></div>
+            </div>
+          </div>
+          <div class="project-card glass-card" data-category="data">
+            <div class="project-image"></div>
+            <div class="project-info">
+              <h3>Uber Data Analysis</h3>
+              <p>Analyzed Uber ride data to identify trends and patterns.</p>
+              <div class="tags"><span>Python</span><span>Data Analysis</span></div>
+            </div>
+          </div>
+          <div class="project-card glass-card" data-category="web">
+            <div class="project-image"></div>
+            <div class="project-info">
+              <h3>Agrotech</h3>
+              <p>Agrotech is a web application that uses artificial intelligence to provide personalized learning
+                experiences to students.</p>
+              <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+            </div>
+          </div>
+          <div class="project-card glass-card" data-category="ml">
+            <div class="project-image"></div>
+            <div class="project-info">
+              <h3>Viswam ai</h3>
+              <p>Viswam AI is a web application that uses artificial intelligence to provide personalized learning
+                experiences to students.</p>
+              <div class="tags"><span>Python</span><span>ML</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="certifications">
+      <div class="container">
+        <h2>Certifications</h2>
+        <div class="certifications-grid">
+          <div class="certificate-card glass-card">
+            <div class="cert-icon">
+              <i class="fas fa-certificate"></i>
+            </div>
+            <div class="cert-info">
+              <h3>Certification 1</h3>
+              <p>Professional Certification</p>
+              <a href="/assets/certificates/certificate1.pdf" target="_blank" class="btn secondary small">View
+                Credential <i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+          <div class="certificate-card glass-card">
+            <div class="cert-icon">
+              <i class="fas fa-award"></i>
+            </div>
+            <div class="cert-info">
+              <h3>Certification 2</h3>
+              <p>Professional Certification</p>
+              <a href="/assets/certificates/certificate2.pdf" target="_blank" class="btn secondary small">View
+                Credential <i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+          <div class="certificate-card glass-card">
+            <div class="cert-icon">
+              <i class="fas fa-medal"></i>
+            </div>
+            <div class="cert-info">
+              <h3>Certification 3</h3>
+              <p>Professional Certification</p>
+              <a href="/assets/certificates/certificate3.pdf" target="_blank" class="btn secondary small">View
+                Credential <i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+          <div class="certificate-card glass-card">
+            <div class="cert-icon">
+              <i class="fas fa-scroll"></i>
+            </div>
+            <div class="cert-info">
+              <h3>Certification 4</h3>
+              <p>Professional Certification</p>
+              <a href="/assets/certificates/certificate4.pdf" target="_blank" class="btn secondary small">View
+                Credential <i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+          <div class="certificate-card glass-card">
+            <div class="cert-icon">
+              <i class="fas fa-graduation-cap"></i>
+            </div>
+            <div class="cert-info">
+              <h3>Certification 5</h3>
+              <p>Professional Certification</p>
+              <a href="/assets/certificates/certificate5.pdf" target="_blank" class="btn secondary small">View
+                Credential <i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="container">
+        <h2>What I Do</h2>
+        <div class="services-grid">
+          <div class="service-card glass-card">
+            <div class="service-icon"><i class="fas fa-code"></i></div>
+            <h3>Web Development</h3>
+            <p>Building responsive, modern, and high-performance web applications using the latest technologies.</p>
+          </div>
+          <div class="service-card glass-card">
+            <div class="service-icon"><i class="fas fa-brain"></i></div>
+            <h3>Machine Learning</h3>
+            <p>Developing intelligent models to solve complex problems and provide data-driven insights.</p>
+          </div>
+          <div class="service-card glass-card">
+            <div class="service-icon"><i class="fas fa-chart-bar"></i></div>
+            <h3>Data Analysis</h3>
+            <p>Transforming raw data into meaningful visualizations and actionable business strategies.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <h2>Let's Connect</h2>
+        <div class="contact-content">
+          <!-- Left Side: Contact Info -->
+          <div class="contact-info glass-card">
+            <h3>Get in Touch</h3>
+            <p>Have a project in mind or want to discuss the latest tech? I'm just a message away.</p>
+
+            <div class="contact-details">
+              <div class="contact-item" onclick="copyToClipboard('gunareddymopuru@gmail.com', 'email-tooltip')">
+                <div class="icon-box"><i class="fas fa-envelope"></i></div>
+                <div class="info-text">
+                  <span class="label">Email</span>
+                  <span class="value">gunareddymopuru@gmail.com</span>
+                </div>
+                <div class="copy-feedback" id="email-tooltip">Copied!</div>
+              </div>
+
+              <div class="contact-item" onclick="copyToClipboard('+917815997345', 'phone-tooltip')">
+                <div class="icon-box"><i class="fas fa-phone"></i></div>
+                <div class="info-text">
+                  <span class="label">Phone</span>
+                  <span class="value">+91 78159 97345</span>
+                </div>
+                <div class="copy-feedback" id="phone-tooltip">Copied!</div>
+              </div>
+
+              <div class="contact-item">
+                <div class="icon-box"><i class="fas fa-map-marker-alt"></i></div>
+                <div class="info-text">
+                  <span class="label">Location</span>
+                  <span class="value">Andhra Pradesh, India</span>
+                </div>
+              </div>
+            </div>
+            <div class="social-connect">
+              <h4>Connect on Socials</h4>
+              <div class="social-links-row">
+                <a href="https://www.linkedin.com/in/gunareddy-mopuru-388a10321/" target="_blank"
+                  class="social-icon linkedin">
+                  <i class="fab fa-linkedin-in"></i>
+                </a>
+                <a href="https://github.com/gunareddy-27" class="social-icon github">
+                  <i class="fab fa-github"></i>
+                </a>
+                <a href="https://www.instagram.com/guna_reddy_27/?next=%2F&hl=en" class="social-icon instagram">
+                  <i class="fab fa-instagram"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+          <!-- Right Side: Contact Form -->
+          <div class="contact-form-wrapper glass-card">
+            <form id="contact-form">
+              <h3>Send Message</h3>
+              <div class="input-group">
+                <input type="text" id="name" required placeholder=" " class="glass-input">
+                <label for="name">Your Name</label>
+                <div class="line"></div>
+              </div>
+              <div class="input-group">
+                <input type="email" id="email" required placeholder=" " class="glass-input">
+                <label for="email">Your Email</label>
+                <div class="line"></div>
+              </div>
+              <div class="input-group">
+                <textarea id="message" required placeholder=" " class="glass-input" rows="4"></textarea>
+                <label for="message">Your Message</label>
+                <div class="line"></div>
+              </div>
+              <button type="submit" class="btn primary submit-btn">
+                <span class="btn-text">Send Message</span>
+                <span class="btn-icon"><i class="fas fa-paper-plane"></i></span>
+                <span class="loader"></span>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2026 Guna Sekhar Reddy Mopuru. All rights reserved.</p>
+  </footer>
+
+  <button id="back-to-top" title="Go to top"><i class="fas fa-arrow-up"></i></button>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>
